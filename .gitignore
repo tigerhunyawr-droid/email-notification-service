@@ -1,0 +1,8 @@
+# Maven build outputs
+target/
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+# Environment files (never commit secrets)
+.env
